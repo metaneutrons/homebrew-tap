@@ -5,21 +5,21 @@ class Cnlman < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/metaneutrons/cnlman/releases/download/v0.2.0/cnlman-v0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "3a7ca29111c694c7f33ce5103424442c3c45ebb4b9d95bdf2e9efdc4e57f16ea"
+      url "https://github.com/metaneutrons/cnlman/releases/download/v0.3.0/cnlman-v0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "a1225b9e3b47223670960728c58284166827ed4ade3e108f70cddd928b31ecbe"
     else
-      url "https://github.com/metaneutrons/cnlman/releases/download/v0.2.0/cnlman-v0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "2a3c6b4b9021b9ee0bae3f69d24529e5ba292a08714325538a26f854d36cf49d"
+      url "https://github.com/metaneutrons/cnlman/releases/download/v0.3.0/cnlman-v0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "01d21709cf607d1ea1478c7ddf9e4f7d7d793e7cd159e9c3f121c3a933ff9b99"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/metaneutrons/cnlman/releases/download/v0.2.0/cnlman-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "be19e62e6129df6e1465f71cba13e8495267274296f672418a5024eb13029c6a"
+      url "https://github.com/metaneutrons/cnlman/releases/download/v0.3.0/cnlman-v0.3.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f1bc24fd0ab2785b1a54746162e27d06e8fae6cce532d21fd2c40dce7e3d9ac2"
     else
-      url "https://github.com/metaneutrons/cnlman/releases/download/v0.2.0/cnlman-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "25173dfb3370b9233490083a6709df8a434ef064d9ef4332654b775f8e805703"
+      url "https://github.com/metaneutrons/cnlman/releases/download/v0.3.0/cnlman-v0.3.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "149242cf5d4a63156a4bbae2d542f0f772329ab13d74c6ab154efffbab790176"
     end
   end
 
