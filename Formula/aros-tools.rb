@@ -11,18 +11,18 @@ class ArosTools < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/metaneutrons/aros-tools/releases/download/v0.6.17/aros-tools-v0.6.17-aarch64-apple-darwin.tar.gz"
-      sha256 "53b27b700b05f437ab43a7d120d8037add70c76907c6914d6a68d3c466e17594"
+      url "https://github.com/metaneutrons/aros-tools/releases/download/v0.6.18/aros-tools-v0.6.18-aarch64-apple-darwin.tar.gz"
+      sha256 "4f06a6c7501e86e7b0a772c36874627368142444a29cd47c9ad29d6385af9ba4"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/metaneutrons/aros-tools/releases/download/v0.6.17/aros-tools-v0.6.17-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b8168c3e07e6d14a1d54c46db948f0b2ca6890c58882514c03c74f0f1f717838"
+      url "https://github.com/metaneutrons/aros-tools/releases/download/v0.6.18/aros-tools-v0.6.18-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ef35e64189ba60c6593a2725ce8d64893e8b013cc2ff8bbe178f18b8bce49ad4"
     else
-      url "https://github.com/metaneutrons/aros-tools/releases/download/v0.6.17/aros-tools-v0.6.17-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "edc2709c81c8e7e5027edd49de26449a84bd37be078eab32bc9172666bf84086"
+      url "https://github.com/metaneutrons/aros-tools/releases/download/v0.6.18/aros-tools-v0.6.18-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "97361e4ac716087526473e85740449179756413606bb70e64afe9e2dd21cd2a1"
     end
   end
 
