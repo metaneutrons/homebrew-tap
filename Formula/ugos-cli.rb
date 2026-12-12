@@ -5,21 +5,21 @@ class UgosCli < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/metaneutrons/ugos-cli/releases/download/v0.28.0/ugos-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "aa7da9c6866e87b695a5f78664ed960a7ae49faaf0903125d5cb15ec0197839b"
+      url "https://github.com/metaneutrons/ugos-cli/releases/download/v0.29.0/ugos-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "552d1b569beed343e298f1ab31dfcebec2555b87e72fd75a6f1269b1beac86d9"
     else
-      url "https://github.com/metaneutrons/ugos-cli/releases/download/v0.28.0/ugos-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "956875068877d15dee6795df2b539ced41531def3b2cbdcefd401742e8649c04"
+      url "https://github.com/metaneutrons/ugos-cli/releases/download/v0.29.0/ugos-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "0df275d579f12d25c338985d5e228a9b2782efe85288f1a6e627518be08d5633"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/metaneutrons/ugos-cli/releases/download/v0.28.0/ugos-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "feadeb9d95b21a05c388f52b3f7a8691b7d8e6c1694329e3180dd7ef92c00f6e"
+      url "https://github.com/metaneutrons/ugos-cli/releases/download/v0.29.0/ugos-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "cb2c1cbe38dbd0d6b3e60b278613684e22a606978be745bc2d64ef6544372449"
     else
-      url "https://github.com/metaneutrons/ugos-cli/releases/download/v0.28.0/ugos-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "392dd0d33534de38226df0538b5ee5c23cf60cbcd04302eeb2333002eed35d6c"
+      url "https://github.com/metaneutrons/ugos-cli/releases/download/v0.29.0/ugos-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d7fe2187835f22dbd52c27f898c2818442442d80bbf2a99b6482b43bbd6ae781"
     end
   end
 
