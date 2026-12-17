@@ -100,7 +100,7 @@ brew install metaneutrons/tap/devserial
 
 **Description:** Modern compiler for the FreeBASIC language
 
-**Version:** 1.26.0
+**Version:** 1.26.1
 
 **Homepage:** https://github.com/metaneutrons/freebasic-ng
 
