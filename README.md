@@ -86,7 +86,7 @@ brew install metaneutrons/tap/devknx
 
 **Description:** Serial terminal with SQLite-buffered output and CLI, TUI, GUI, REST and MCP
 
-**Version:** 0.2.22
+**Version:** 0.2.23
 
 **Homepage:** https://github.com/metaneutrons/devserial
 
