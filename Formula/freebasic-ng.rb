@@ -6,11 +6,11 @@ class FreebasicNg < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/metaneutrons/freebasic-ng/releases/download/v1.26.1/freebasic-ng-1.26.1-darwin-aarch64.tar.xz"
-      sha256 "2622bbbe4b8cfd42b5602f7b2eb07abc80bc4bf015d37db8103eb2014681ef23"
+      url "https://github.com/metaneutrons/freebasic-ng/releases/download/v1.27.0/freebasic-ng-1.27.0-darwin-aarch64.tar.xz"
+      sha256 "20f1cc40a55f12dda71746b0faefa09e0e88824ade19cb6bf66714591424ada2"
     elsif Hardware::CPU.intel?
-      url "https://github.com/metaneutrons/freebasic-ng/releases/download/v1.26.1/freebasic-ng-1.26.1-darwin-x86_64.tar.xz"
-      sha256 "58624e32d49dc9549d8dab2bb395709223eb4ef51d40e9f560cd9ca67aa762b1"
+      url "https://github.com/metaneutrons/freebasic-ng/releases/download/v1.27.0/freebasic-ng-1.27.0-darwin-x86_64.tar.xz"
+      sha256 "3a7c135a048fd060609b0c5cc04e2f5c391a1438083cba1b06e79105396f149f"
     end
   end
 
