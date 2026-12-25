@@ -30,7 +30,7 @@ brew install metaneutrons/tap/amiga-gcc
 
 **Description:** Reproducible host-side build and development tools for AROS
 
-**Version:** 0.6.25
+**Version:** 0.6.26
 
 **Homepage:** https://github.com/metaneutrons/aros-tools
 
