@@ -44,7 +44,7 @@ brew install metaneutrons/tap/aros-tools
 
 **Description:** USB print server for Brother PT and QL label printers
 
-**Version:** 0.3.5
+**Version:** 0.3.6
 
 **Homepage:** https://github.com/metaneutrons/bups
 

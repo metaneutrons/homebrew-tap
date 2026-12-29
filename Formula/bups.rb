@@ -5,23 +5,23 @@ class Bups < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/metaneutrons/bups/releases/download/v0.3.5/bups-0.3.5-x86_64-apple-darwin.tar.gz"
-      sha256 "4f4c3612248cf66ae87a45f29dd43e8c326c30f90e99e4271e5e7207050b39f0"
+      url "https://github.com/metaneutrons/bups/releases/download/v0.3.6/bups-0.3.6-x86_64-apple-darwin.tar.gz"
+      sha256 "f6429d261bba46da8be1cb7b4c4a969b4f2530ee63c670a15d0fd4375f20c0ce"
     end
     on_arm do
-      url "https://github.com/metaneutrons/bups/releases/download/v0.3.5/bups-0.3.5-aarch64-apple-darwin.tar.gz"
-      sha256 "62101026d6bbdf0e97573661ca9d9431f12f43cca3b8772573c8fc15b1fdfb3f"
+      url "https://github.com/metaneutrons/bups/releases/download/v0.3.6/bups-0.3.6-aarch64-apple-darwin.tar.gz"
+      sha256 "304c20862cb6333e48a52563833c2535b7c2bd9006333265b883acad0094cca5"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/metaneutrons/bups/releases/download/v0.3.5/bups-0.3.5-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "460a5cc752220a1f4a012a429c7e4690fe13352a6021b7934cec97a5871ae2eb"
+      url "https://github.com/metaneutrons/bups/releases/download/v0.3.6/bups-0.3.6-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "cff6b66a17e9fdda2d90149a9ac708cc8cfb1881638b8f7230b281cf0e4db8c5"
     end
     on_arm do
-      url "https://github.com/metaneutrons/bups/releases/download/v0.3.5/bups-0.3.5-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "f58a9c0f28c78f173043e25a175a1b32468134d33ee2618b567021de3a9140d5"
+      url "https://github.com/metaneutrons/bups/releases/download/v0.3.6/bups-0.3.6-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "e4b3f24182f78adc36128ba8180ff889096518f9160aaf58ea3c62bd60f7a559"
     end
   end
 
