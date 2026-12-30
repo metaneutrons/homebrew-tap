@@ -6,11 +6,11 @@ class Png2lvgl < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/metaneutrons/png2lvgl/releases/download/v0.3.12/png2lvgl-0.3.12-aarch64-apple-darwin.tar.gz"
-      sha256 "e9e0dbc14a6fd3df1e6c32ef03c1076bd466055d196e912b752adb28b69bec39"
+      url "https://github.com/metaneutrons/png2lvgl/releases/download/v0.3.14/png2lvgl-0.3.14-aarch64-apple-darwin.tar.gz"
+      sha256 "ddc3b8f0e32c60be81a3b13b361370038b9d00b51942a2cd6ef7cfb65383b355"
     else
-      url "https://github.com/metaneutrons/png2lvgl/releases/download/v0.3.12/png2lvgl-0.3.12-x86_64-apple-darwin.tar.gz"
-      sha256 "52a050eb324df5fad353cf650e026e513abb418b1b9e137c80ad372649e90855"
+      url "https://github.com/metaneutrons/png2lvgl/releases/download/v0.3.14/png2lvgl-0.3.14-x86_64-apple-darwin.tar.gz"
+      sha256 "1507d8567e48dcc967606cb6953211cafcc850efde57f171439376b9e4f078e5"
     end
   end
 
