@@ -156,7 +156,7 @@ brew install metaneutrons/tap/pfs3
 
 **Description:** Convert PNG images to LVGL C arrays
 
-**Version:** 0.3.12
+**Version:** 0.3.14
 
 **Homepage:** https://github.com/metaneutrons/png2lvgl
 
