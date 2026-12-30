@@ -142,7 +142,7 @@ brew install metaneutrons/tap/morphos-cross
 
 **Description:** PFS3 (Amiga Professional File System III) tools
 
-**Version:** 0.1.6
+**Version:** 0.1.7
 
 **Homepage:** https://github.com/metaneutrons/pfs3
 
