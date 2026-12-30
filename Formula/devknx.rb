@@ -10,8 +10,8 @@ class Devknx < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/metaneutrons/devknx/releases/download/v0.5.0/devknx-v0.5.0-aarch64-apple-darwin.tar.gz"
-      sha256 "4aef534e328bcd16d327bc77af965c3a838dafd136a2e037e1ee5ed067acdae2"
+      url "https://github.com/metaneutrons/devknx/releases/download/v0.6.0/devknx-v0.6.0-aarch64-apple-darwin.tar.gz"
+      sha256 "9c2426785d663b7485cb707b3e9949900faf4200702eaf95ee2c64353bd23974"
     end
   end
 
@@ -24,11 +24,11 @@ class Devknx < Formula
     depends_on "mesa"
     depends_on "wayland"
     if Hardware::CPU.arm?
-      url "https://github.com/metaneutrons/devknx/releases/download/v0.5.0/devknx-v0.5.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ff042960ce2d1be24953f6c5c35f1e4ec2f0976b71556b24df7a23b1ae8cdff6"
+      url "https://github.com/metaneutrons/devknx/releases/download/v0.6.0/devknx-v0.6.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ebcb9198af75638227c69d2097cd97e63c183e808867c30437fb1d79903ade3e"
     else
-      url "https://github.com/metaneutrons/devknx/releases/download/v0.5.0/devknx-v0.5.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "42cce19d66e1c9d3157fe522eb252f4cdc16a8e8c34dc437f85e3f628378e2c4"
+      url "https://github.com/metaneutrons/devknx/releases/download/v0.6.0/devknx-v0.6.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2f99da9c868fbf4a9dad70d6ef48aac7e57e6a7d56703a3aa7eee8e5953dfdd2"
     end
   end
 
