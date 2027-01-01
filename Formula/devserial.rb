@@ -8,21 +8,21 @@ class Devserial < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/metaneutrons/devserial/releases/download/devserial-v0.2.29/devserial-0.2.29-aarch64-apple-darwin.tar.gz"
-      sha256 "838a1288749f7c43b39e173a0715471965adebebf977690c2e7bf522ad5ed2ba"
+      url "https://github.com/metaneutrons/devserial/releases/download/devserial-v0.3.0/devserial-0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "365b16339964c1786eaa63f5363eeaca75178d620eb091c3a323e4591c3b231e"
     else
-      url "https://github.com/metaneutrons/devserial/releases/download/devserial-v0.2.29/devserial-0.2.29-x86_64-apple-darwin.tar.gz"
-      sha256 "af98d386e5ab537441b4b60f5489a2a64c32fa9bdc49818096343d34c3f09669"
+      url "https://github.com/metaneutrons/devserial/releases/download/devserial-v0.3.0/devserial-0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "73232ceaa0c6189b555c2736fda86afef5deaaa0141c569fba4575401b51a099"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/metaneutrons/devserial/releases/download/devserial-v0.2.29/devserial-0.2.29-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6fc0e3d7d9794b1285169514f3a9ede05640966ef95e843187a98f8a3b47f875"
+      url "https://github.com/metaneutrons/devserial/releases/download/devserial-v0.3.0/devserial-0.3.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ed929fdcab4dcbf4aebd668bcf42cb07fad53a1bfbce4e5aa9c4d79d518a6f85"
     else
-      url "https://github.com/metaneutrons/devserial/releases/download/devserial-v0.2.29/devserial-0.2.29-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "80082886545ecfe0dfb6295182f37ac797e8e2e3f22828ac53008be7b242938f"
+      url "https://github.com/metaneutrons/devserial/releases/download/devserial-v0.3.0/devserial-0.3.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "64d57fb16709c024359a5e6c84207c000dad497f22d94100eee7d848d93840b1"
     end
   end
 
