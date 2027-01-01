@@ -10,8 +10,8 @@ class Devknx < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/metaneutrons/devknx/releases/download/v0.6.2/devknx-v0.6.2-aarch64-apple-darwin.tar.gz"
-      sha256 "735dec591c9ad306c792702b6f15976da66350b9f1768dcb926a2c315586495d"
+      url "https://github.com/metaneutrons/devknx/releases/download/v0.7.0/devknx-v0.7.0-aarch64-apple-darwin.tar.gz"
+      sha256 "b52e15b68914cff05a8c9d05876ccec27349057fe1b8683a2cb38e74ddd4f29d"
     end
   end
 
@@ -24,11 +24,11 @@ class Devknx < Formula
     depends_on "mesa"
     depends_on "wayland"
     if Hardware::CPU.arm?
-      url "https://github.com/metaneutrons/devknx/releases/download/v0.6.2/devknx-v0.6.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c35dffad909e2ccfe01faff10c9a37632bc8416257eecd7698fac1f8b51975dc"
+      url "https://github.com/metaneutrons/devknx/releases/download/v0.7.0/devknx-v0.7.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "03cca70a1d778f93805bf2c56386c2f3e1bce04e170f742da4a003155ddf71df"
     else
-      url "https://github.com/metaneutrons/devknx/releases/download/v0.6.2/devknx-v0.6.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "21b5ad3161c97af7bbbb3d50aa2ae9af40c668c63d857f6c87acfc108b250362"
+      url "https://github.com/metaneutrons/devknx/releases/download/v0.7.0/devknx-v0.7.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "091791642061dcc51b181a17808f4ed0da01aab5ef32d404a074dc29610a67b1"
     end
   end
 
@@ -47,6 +47,7 @@ class Devknx < Formula
       bin.install root
     end
     source_root = File.dirname(root)
+    doc.install File.join(source_root, "LICENSE")
     doc.install File.join(source_root, "THIRD-PARTY-NOTICES.md")
     doc.install File.join(source_root, "licenses")
   end
